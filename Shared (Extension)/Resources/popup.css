@@ -1,13 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&display=swap');
+
 :root {
     color-scheme: light dark;
 }
 
-body {
-    width: 100px;
-    padding: 10px;
+body, html {
+    padding: 0;
+    margin: 0;
+    
+    font-family: "Cardo", serif;
+}
 
-    font-family: system-ui;
+#app {
+    height: 100%;
+}
+
+#header {
+    display: flex;
+}
+
+#logo {
+    
+}
+
+#menu {
+    display: flex;
+    overflow-x: auto;
+    border-bottom: 1px solid lightgray;
+}
+
+#menu::-webkit-scrollbar {
+    display: none;
+}
+
+#menu button {
+    border: none;
+    background-color: white;
+    white-space: nowrap;
+    padding: 15px 20px;
+    font-size: 0.8rem;
+    font-family: "Cardo", serif;
+}
+
+#menu button:hover {
+    cursor: pointer;
+    background-color: lightgray;
+}
+
+#menu button.active {
+    background-color: lightgray;
+    font-weight: bold;
+}
+
+button .skeleton {
+    background-color: lightgray;
+    width: 5rem;
+    height: 1rem;
+    border-radius: 4px;
+}
+
+#text-container {
+    max-width: 60%;
+    margin: 5rem auto;
+}
+
+#text {
+    line-height: 2rem;
+}
+
+#text .title {
     text-align: center;
+    width: fit-content;
+    padding-bottom: 1rem;
+    margin: 3rem auto;
+    border-bottom: 2px lightgray solid;
+}
+
+#text .hebrew {
+    direction: rtl;
+    text-align: right;
+    font-size: 1.4rem;
+}
+
+#text .english {
+    direction: ltr;
+    text-align: left;
+    font-size: 1.2rem;
+    color: gray;
 }
 
 @media (prefers-color-scheme: dark) {
